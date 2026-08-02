@@ -1,0 +1,12 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local Databases / Outputs (Optional)
+*.db
+chroma_db/
